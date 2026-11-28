@@ -15,7 +15,7 @@ def generate_prompts():
     cmd_outfile_path = os.path.join(cfg_data["output_dir_pdf"], 'composition-prompts')
     cmd_log_path = cfg_data["lilypond_log_filepath"]
 
-    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
+    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG --png -dresolution=144 --pdf -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
 
     try:
         retcode = subprocess.call(cmd_string, shell=True)

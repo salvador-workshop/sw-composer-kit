@@ -12,7 +12,7 @@ def generate_all_schemata():
     cmd_outfile_path = os.path.join(cfg_data["output_dir_pdf"], "all-schemata")
     cmd_log_path = cfg_data["lilypond_log_filepath"]
 
-    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
+    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG --png --pdf -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
 
     try:
         retcode = subprocess.call(cmd_string, shell=True)
@@ -32,7 +32,7 @@ def generate_all_forms():
     cmd_outfile_path = os.path.join(cfg_data["output_dir_pdf"], "all-forms")
     cmd_log_path = cfg_data["lilypond_log_filepath"]
 
-    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
+    cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG --png -dresolution=144 --pdf -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
 
     try:
         retcode = subprocess.call(cmd_string, shell=True)
