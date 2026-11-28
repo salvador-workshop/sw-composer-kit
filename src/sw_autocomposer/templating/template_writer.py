@@ -60,10 +60,76 @@ def write_random_forms():
     converted_content = converted_content.replace(
         template_strings["form_img_path_small"], random_small_form
     )
-    write_lilypond_internal_file("random-forms", converted_content)
 
+    write_lilypond_internal_file("random-forms", converted_content)
     return 0
 
 
 def write_random_schemata():
+    random_sch_opening = random.choice(cfg_data["schemata"]["opening"])
+    random_sch_continuing = random.choice(cfg_data["schemata"]["continuing"])
+    random_sch_contrast = random.choice(cfg_data["schemata"]["contrasting"])
+
+    random_transpose_target = random.choice(transpose_target_list)
+    template_target = template_strings["schema_transpose_keys"]
+    random_transpose_expr = template_target.replace(
+        "c c", f"c {random_transpose_target}"
+    )
+
+    print(
+        random_sch_opening,
+        random_sch_continuing,
+        random_sch_contrast,
+    )
+
+    sch_id_var_opening = random_sch_opening["var"]
+    sch_id_var_continuing = random_sch_continuing["var"]
+    sch_id_var_contrast = random_sch_contrast["var"]
+
+    sch_label_opening = random_sch_opening["name"]
+    sch_label_continuing = random_sch_continuing["name"]
+    sch_label_contrast = random_sch_contrast["name"]
+
+    sch_path_opening = f"../data/schemata/opening/{random_sch_opening["id"]}.ly"
+    sch_path_continuing = (
+        f"../data/schemata/continuing/{random_sch_continuing["id"]}.ly"
+    )
+    sch_path_contrast = f"../data/schemata/contrasting/{random_sch_contrast["id"]}.ly"
+
+    with open(template_paths["random_schemata"], "r") as template_file:
+        og_content = template_file.read()
+
+    out_content = og_content.replace(
+        template_strings["schema_id_var_opening"], sch_id_var_opening
+    )
+    out_content = out_content.replace(
+        template_strings["schema_id_var_continuing"], sch_id_var_continuing
+    )
+    out_content = out_content.replace(
+        template_strings["schema_id_var_contrast"], sch_id_var_contrast
+    )
+
+    out_content = out_content.replace(
+        template_strings["schema_label_opening"], sch_label_opening
+    )
+    out_content = out_content.replace(
+        template_strings["schema_label_continuing"], sch_label_continuing
+    )
+    out_content = out_content.replace(
+        template_strings["schema_label_contrast"], sch_label_contrast
+    )
+
+    out_content = out_content.replace(
+        template_strings["schema_path_opening"], sch_path_opening
+    )
+    out_content = out_content.replace(
+        template_strings["schema_path_continuing"], sch_path_continuing
+    )
+    out_content = out_content.replace(
+        template_strings["schema_path_contrast"], sch_path_contrast
+    )
+
+    out_content = out_content.replace(template_target, random_transpose_expr)
+
+    write_lilypond_internal_file("random-schemata", out_content)
     return 0

@@ -24,15 +24,15 @@ def get_all_available_schemata(data_filepath):
 
         opening_schemata = data_json["openingSchemata"]
         for schema in opening_schemata:
-            opening_schemata_ids.append(schema["id"])
+            opening_schemata_ids.append(schema)
 
         continuing_schemata = data_json["continuingSchemata"]
         for schema in continuing_schemata:
-            continuing_schemata_ids.append(schema["id"])
+            continuing_schemata_ids.append(schema)
 
         contrasting_schemata = data_json["contrastingSchemata"]
         for schema in contrasting_schemata:
-            contrasting_schemata_ids.append(schema["id"])
+            contrasting_schemata_ids.append(schema)
 
     return {
         "opening": opening_schemata_ids,

@@ -13,16 +13,21 @@ template_paths = {
     "random_schemata": os.path.join(
         cfg_data["lilypond_templates_dir"], "all-schemata-template.ly"
     ),
-    "random_forms": os.path.join(
-        cfg_data["lilypond_templates_dir"], "random-forms.ly"
-    ),
+    "random_schemata": os.path.join(cfg_data["lilypond_templates_dir"], "random-schemata.ly"),
+    "random_forms": os.path.join(cfg_data["lilypond_templates_dir"], "random-forms.ly"),
 }
 
 template_strings = {
     "schema_transpose_keys": "\\transpose c c",
-    "schema_id": "SchemaId",
-    "schema_id_var": "SchemaIdVar",
-    "schema_label": "SchemaLabel",
+    "schema_id_var_opening": "SchemaIdVarOpening",
+    "schema_id_var_continuing": "SchemaIdVarContinuing",
+    "schema_id_var_contrast": "SchemaIdVarContrast",
+    "schema_label_opening": "SchemaLabelOpening",
+    "schema_label_continuing": "SchemaLabelContinuing",
+    "schema_label_contrast": "SchemaLabelContrast",
+    "schema_path_opening": "SchemaPathOpening",
+    "schema_path_continuing": "SchemaPathContinuing",
+    "schema_path_contrast": "SchemaPathContrast",
     "form_time_signature": "FormTimeSignature",
     "form_img_path_eight_bar": "FormImgPathEightBar",
     "form_img_path_small": "FormImgPathSmall",
@@ -35,8 +40,8 @@ transpose_target_list = [
     "a,",
     "e",
     "b,",
-    "fs",
-    "gf",
+    "fs,",
+    "gf,",
     "df",
     "af,",
     "ef",

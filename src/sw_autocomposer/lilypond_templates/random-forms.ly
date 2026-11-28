@@ -1,15 +1,15 @@
 \version "2.25.13"
 \language "english" 
 
-\markup { \fontsize #6 \bold "Time Signature" }
+\markup { \fontsize #4 \bold "Time Signature" }
 
 \markup \vspace #0.4
 
-\markup { \fontsize #4 "FormTimeSignature" }
+\markup { \fontsize #3 "FormTimeSignature" }
 
 \markup \vspace #1
 
-\markup { \fontsize #6 \bold "Eight Measure Form" }
+\markup { \fontsize #4 \bold "Eight Measure Form" }
 
 \markup \vspace #0.4
 
@@ -37,7 +37,7 @@
 
 \markup \vspace #1
 
-\markup { \fontsize #6 \bold "Small Form" }
+\markup { \fontsize #4 \bold "Small Form" }
 
 \markup \vspace #0.4
 

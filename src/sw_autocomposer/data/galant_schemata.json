@@ -3,46 +3,55 @@
     "openingSchemata": [
         {
             "id": "meyer",
+            "var": "Meyer",
             "name": "Meyer",
             "description": ""
         },
         {
             "id": "jupiter",
+            "var": "Jupiter",
             "name": "Jupiter",
             "description": ""
         },
         {
             "id": "jupiter-alt",
+            "var": "JupiterAlt",
             "name": "Jupiter (alt)",
             "description": ""
         },
         {
             "id": "aprile",
+            "var": "Aprile",
             "name": "Aprile",
             "description": ""
         },
         {
             "id": "pastorella",
+            "var": "Pastorella",
             "name": "Pastorella",
             "description": ""
         },
         {
             "id": "do-re-mi",
+            "var": "DoReMi",
             "name": "Do-Re-Mi",
             "description": ""
         },
         {
             "id": "sol-fa-mi",
+            "var": "SolFaMi",
             "name": "Sol-Fa-Mi",
             "description": ""
         },
         {
             "id": "sol-fa-mi-alt",
+            "var": "SolFaMiAlt",
             "name": "Sol-Fa-Mi (alt)",
             "description": ""
         },
         {
             "id": "romanesca",
+            "var": "Romanesca",
             "name": "Romanesca",
             "description": ""
         }
@@ -50,31 +59,37 @@
     "continuingSchemata": [
         {
             "id": "prinner",
+            "var": "Prinner",
             "name": "Prinner",
             "description": ""
         },
         {
             "id": "prinner-alt",
+            "var": "PrinnerAlt",
             "name": "Prinner (alt)",
             "description": ""
         },
         {
             "id": "mod-prinner",
+            "var": "ModPrinner",
             "name": "Modulating Prinner",
             "description": ""
         },
         {
             "id": "mod-prinner-alt",
+            "var": "ModPrinnerAlt",
             "name": "Modulating Prinner (alt)",
             "description": ""
         },
         {
             "id": "passo-indietro",
+            "var": "PassoIndietro",
             "name": "Passo Indietro",
             "description": ""
         },
         {
             "id": "mod-passo-indietro",
+            "var": "ModPassoIndietro",
             "name": "Mod. Passo Indietro",
             "description": ""
         }
@@ -82,21 +97,25 @@
     "contrastingSchemata": [
         {
             "id": "quiescenza",
+            "var": "Quiescenza",
             "name": "Quiescenza",
             "description": ""
         },
         {
             "id": "ponte",
+            "var": "Ponte",
             "name": "Ponte",
             "description": ""
         },
         {
             "id": "fenaroli",
+            "var": "Fenaroli",
             "name": "Fenaroli",
             "description": ""
         },
         {
             "id": "indugio",
+            "var": "Indugio",
             "name": "Indugio",
             "description": ""
         }
