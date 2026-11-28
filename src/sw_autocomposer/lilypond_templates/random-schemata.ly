@@ -1,22 +1,10 @@
-\version "2.25.13"
-\language "english"
-
-% Opening Schemata
-\include "SchemaPathOpening"
-
-% Continuing Schemata
-\include "SchemaPathContinuing"
-
-% Contrasting Schemata
-\include "SchemaPathContrast"
-
 %------------------------------------------------------------
 
 \header {
-  title = \markup { \fontsize #4 "Harmonic Schemata" }
+  subtitle = \markup { \fontsize #5 "Harmonic Schemata" }
 }
 
-\markup { \fontsize #3 \bold "Opening Schema" }
+\markup { \fontsize #4 \bold "Opening Schema" }
 
 \score {
   \header { piece = "SchemaLabelOpening" }
@@ -49,7 +37,7 @@
 
 %------------------------------------------------------------
 
-\markup { \fontsize #3 \bold "Continuing Schema" }
+\markup { \fontsize #4 \bold "Continuing Schema" }
 
 \score {
   \header { piece = "SchemaLabelContinuing" }
@@ -82,7 +70,7 @@
 
 %------------------------------------------------------------
 
-\markup { \fontsize #3 \bold "Contrasting Schema" }
+\markup { \fontsize #4 \bold "Contrasting Schema" }
 
 \score {
   \header { piece = "SchemaLabelContrast" }

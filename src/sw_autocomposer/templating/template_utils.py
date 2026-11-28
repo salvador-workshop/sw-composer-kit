@@ -14,11 +14,13 @@ template_paths = {
         cfg_data["lilypond_templates_dir"], "all-schemata-template.ly"
     ),
     "random_schemata": os.path.join(cfg_data["lilypond_templates_dir"], "random-schemata.ly"),
+    "random_schemata_vars": os.path.join(cfg_data["lilypond_templates_dir"], "random-schemata-vars.ly"),
     "random_forms": os.path.join(cfg_data["lilypond_templates_dir"], "random-forms.ly"),
 }
 
 template_strings = {
     "schema_transpose_keys": "\\transpose c c",
+    "generation_datetime": "GenerationDateTime",
     "schema_id_var_opening": "SchemaIdVarOpening",
     "schema_id_var_continuing": "SchemaIdVarContinuing",
     "schema_id_var_contrast": "SchemaIdVarContrast",

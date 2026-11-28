@@ -1,4 +1,4 @@
-import argparse, os, random, json
+import argparse, os, random, json, datetime
 
 from ..utils import get_cfg_data
 from .template_utils import template_paths, template_strings, transpose_target_list
@@ -85,6 +85,8 @@ def write_random_schemata():
     sch_id_var_opening = random_sch_opening["var"]
     sch_id_var_continuing = random_sch_continuing["var"]
     sch_id_var_contrast = random_sch_contrast["var"]
+    gen_datetime = datetime.datetime.now()
+    gen_datetime_val = gen_datetime.strftime("%b %d, %Y (%H:%M:%S)")
 
     sch_label_opening = random_sch_opening["name"]
     sch_label_continuing = random_sch_continuing["name"]
@@ -96,10 +98,32 @@ def write_random_schemata():
     )
     sch_path_contrast = f"../data/schemata/contrasting/{random_sch_contrast["id"]}.ly"
 
-    with open(template_paths["random_schemata"], "r") as template_file:
-        og_content = template_file.read()
+    # ------------------------------------------------------------
 
-    out_content = og_content.replace(
+    with open(template_paths["random_schemata_vars"], "r") as template_file:
+        og_content_vars = template_file.read()
+
+    out_content_vars = og_content_vars.replace(
+        template_strings["schema_path_opening"], sch_path_opening
+    )
+    out_content_vars = out_content_vars.replace(
+        template_strings["schema_path_continuing"], sch_path_continuing
+    )
+    out_content_vars = out_content_vars.replace(
+        template_strings["schema_path_contrast"], sch_path_contrast
+    )
+    out_content_vars = out_content_vars.replace(
+        template_strings["generation_datetime"], gen_datetime_val
+    )
+
+    write_lilypond_internal_file("random-schemata-vars", out_content_vars)
+
+    # ------------------------------------------------------------
+
+    with open(template_paths["random_schemata"], "r") as template_file:
+        og_content_main = template_file.read()
+
+    out_content = og_content_main.replace(
         template_strings["schema_id_var_opening"], sch_id_var_opening
     )
     out_content = out_content.replace(
@@ -117,16 +141,6 @@ def write_random_schemata():
     )
     out_content = out_content.replace(
         template_strings["schema_label_contrast"], sch_label_contrast
-    )
-
-    out_content = out_content.replace(
-        template_strings["schema_path_opening"], sch_path_opening
-    )
-    out_content = out_content.replace(
-        template_strings["schema_path_continuing"], sch_path_continuing
-    )
-    out_content = out_content.replace(
-        template_strings["schema_path_contrast"], sch_path_contrast
     )
 
     out_content = out_content.replace(template_target, random_transpose_expr)

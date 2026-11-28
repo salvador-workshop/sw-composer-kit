@@ -3,6 +3,8 @@
 
 #(set-default-paper-size "letter")
 
+\include "./random-schemata-vars.internal.ly"
+
 \book {
   %% book paper, which is inherited by all children bookparts
   \paper {
@@ -28,10 +30,13 @@
 
   %% book header, which is inherited by the first bookpart
   \header {
-    title = "Book title"
-    copyright = "Copyright line on book first page"
-    parttagline = "Part tagline"
-    tagline = "Book tagline"
+    title = \markup \center-column {
+       \fontsize #3 "Composition Prompts"
+        \vspace #0.4
+    }
+    % copyright = "Copyright line on book first page"
+    % parttagline = "Part tagline"
+    tagline = \markup { "Generated on " \generationDateTime }
   }
 
   \bookpart {
