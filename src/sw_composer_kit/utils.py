@@ -5,7 +5,7 @@ file_dir = os.path.dirname(os.path.realpath(__file__))
 repo_root_dir = os.path.join(file_dir, "../../")
 output_dir = os.path.join(repo_root_dir, "output")
 src_dir = os.path.join(repo_root_dir, "src")
-package_dir = os.path.join(src_dir, "sw_autocomposer")
+package_dir = os.path.join(src_dir, "sw_composer_kit")
 
 data_dir = os.path.join(package_dir, "data")
 forms_img_dir = os.path.join(data_dir, "img/form")
@@ -95,7 +95,7 @@ def get_cfg_data():
         "lilypond_dir": lilypond_dir,
         "lilypond_templates_dir": lilypond_templates_dir,
         "templating_dir": templating_dir,
-        "cfg_filename": "autocomposer.config.json",
+        "cfg_filename": "composer-kit.config.json",
         "comp_form_filename": "composition_form.json",
         "galant_schemata_filename": "galant_schemata.json",
     }

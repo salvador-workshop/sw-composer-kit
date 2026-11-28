@@ -1,6 +1,14 @@
-# sw-autocomposer
+# sw-composer-kit
 
-Tools for music composition.
+Salvador Workshop's toolkit for music composition and music studies.
+
+## OVERVIEW
+
+The goal of this project is to leverage LilyPond and other music-related libraries to create tools for music composition and study.
+
+### Composition Prompts
+
+Generating 
 
 ## USAGE
 
