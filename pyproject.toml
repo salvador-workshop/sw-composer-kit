@@ -1,6 +1,6 @@
 [project]
 name = "sw-autocomposer"
-version = "0.2.2dev0"
+version = "0.2.2"
 description = "Tools for music composition"
 authors = [{ name = "RJ Salvador", email = "salvador.workshop@gmail.com" }]
 readme = "README.md"
@@ -9,6 +9,7 @@ dependencies = []
 
 [tool.poetry.scripts]
 generate-prompts = "src.sw_autocomposer.generate_prompts:generate_prompts"
+generate-prompt-inventory = "src.sw_autocomposer.generate_prompt_inventory:generate_prompt_inventory"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

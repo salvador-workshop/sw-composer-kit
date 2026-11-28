@@ -17,12 +17,6 @@ def generate_prompts():
 
     cmd_string = f"lilypond -dbackend={cmd_backend_opt} -l DEBUG -o {cmd_outfile_path} {cmd_infile_path} &> {cmd_log_path}"
 
-    print(cmd_backend_opt)
-    print(cmd_infile_path)
-    print(cmd_outfile_path)
-    print(cmd_log_path)
-    print(cmd_string)
-
     try:
         retcode = subprocess.call(cmd_string, shell=True)
         if retcode < 0:
