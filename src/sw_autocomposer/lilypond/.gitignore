@@ -4,3 +4,6 @@
 
 # Internal generated scripts
 *.internal.ly
+
+# Logging
+lilypond_log.txt

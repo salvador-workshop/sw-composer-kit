@@ -107,6 +107,7 @@ def get_cfg_data():
     cfg_data["galant_schemata_filepath"] = os.path.join(
         cfg_data["data_dir"], cfg_data["galant_schemata_filename"]
     )
+    cfg_data["lilypond_log_filepath"] = os.path.join(lilypond_dir, "lilypond_log.txt")
 
     with open(f"{cfg_data['cfg_filepath']}", "r") as file:
         cfg_json = json.load(file)
@@ -116,6 +117,7 @@ def get_cfg_data():
         cfg_data["output_dir_pdf"] = os.path.join(
             repo_root_dir, cfg_json["paths"]["outputDirectoryPdf"]
         )
+    cfg_data["prompts_filepath"] = os.path.join(lilypond_dir, "prompts-schemata-forms.ly")
 
     cfg_data["schemata"] = get_all_available_schemata(
         cfg_data["galant_schemata_filepath"]
