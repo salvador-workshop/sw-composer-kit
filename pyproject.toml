@@ -1,6 +1,6 @@
 [project]
 name = "sw-autocomposer"
-version = "0.2.0"
+version = "0.2.1"
 description = "Tools for music composition"
 authors = [{ name = "RJ Salvador", email = "salvador.workshop@gmail.com" }]
 readme = "README.md"
@@ -8,14 +8,7 @@ requires-python = ">=3.13"
 dependencies = []
 
 [tool.poetry.scripts]
-get-opening-schema = "src.sw_autocomposer.get_opening_schema:get_opening_schema"
-get-continuing-schema = "src.sw_autocomposer.get_continuing_schema:get_continuing_schema"
-get-contrasting-schema = "src.sw_autocomposer.get_contrasting_schema:get_contrasting_schema"
-get-combo-schema = "src.sw_autocomposer.get_combo_schema:get_combo_schema"
-get-comp-form-eight = "src.sw_autocomposer.get_comp_form_eight:get_comp_form_eight"
-get-comp-form-sixteen = "src.sw_autocomposer.get_comp_form_sixteen:get_comp_form_sixteen"
-get-comp-form-small = "src.sw_autocomposer.get_comp_form_small:get_comp_form_small"
-write-templates = "src.sw_autocomposer.write_templates:write_templates"
+generate-prompts = "src.sw_autocomposer.generate_prompts:generate_prompts"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

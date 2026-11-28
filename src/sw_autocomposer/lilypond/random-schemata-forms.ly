@@ -31,12 +31,12 @@
   %% book header, which is inherited by the first bookpart
   \header {
     title = \markup \center-column {
-       \fontsize #3 "Composition Prompts"
-        \vspace #0.4
+      \fontsize #3 "Composition Prompts"
+      \vspace #0.5
     }
     % copyright = "Copyright line on book first page"
-    % parttagline = "Part tagline"
-    tagline = \markup { "Generated on " \generationDateTime }
+    parttagline = \markup { "Generated on " \generationDateTime }
+    % tagline = \markup { "Generated on " \generationDateTime }
   }
 
   \bookpart {

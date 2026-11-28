@@ -20,21 +20,21 @@ def write_all_schemata():
     return 0
 
 
-def write_all_schemata_random():
-    """Writes all schemata to one random key."""
-    random_transpose_target = random.choice(transpose_target_list)
-    template_target = template_strings["schema_transpose_keys"]
-    random_transpose_expr = template_target.replace(
-        "c c", f"c {random_transpose_target}"
-    )
+# def write_all_schemata_random():
+#     """Writes all schemata to one random key."""
+#     random_transpose_target = random.choice(transpose_target_list)
+#     template_target = template_strings["schema_transpose_keys"]
+#     random_transpose_expr = template_target.replace(
+#         "c c", f"c {random_transpose_target}"
+#     )
 
-    with open(template_paths["all_schemata_random"], "r") as template_file:
-        template_content = template_file.read()
+#     with open(template_paths["all_schemata_random"], "r") as template_file:
+#         template_content = template_file.read()
 
-    converted_content = template_content.replace(template_target, random_transpose_expr)
-    write_lilypond_internal_file("all-schemata-random", converted_content)
+#     converted_content = template_content.replace(template_target, random_transpose_expr)
+#     write_lilypond_internal_file("all-schemata-random", converted_content)
 
-    return 0
+#     return 0
 
 
 def write_random_forms():
@@ -45,8 +45,6 @@ def write_random_forms():
 
     random_small_form_id = f"{random.choice(cfg_data["forms"]["small"])}.png"
     random_small_form = f"../data/img/form/{random_small_form_id}"
-
-    print(random_time_sig, random_eight_bar_form, random_small_form)
 
     with open(template_paths["random_forms"], "r") as template_file:
         template_content = template_file.read()
@@ -74,12 +72,6 @@ def write_random_schemata():
     template_target = template_strings["schema_transpose_keys"]
     random_transpose_expr = template_target.replace(
         "c c", f"c {random_transpose_target}"
-    )
-
-    print(
-        random_sch_opening,
-        random_sch_continuing,
-        random_sch_contrast,
     )
 
     sch_id_var_opening = random_sch_opening["var"]

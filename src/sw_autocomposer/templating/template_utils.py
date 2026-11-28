@@ -4,15 +4,6 @@ from ..utils import get_cfg_data
 cfg_data = get_cfg_data()
 
 template_paths = {
-    "all_schemata": os.path.join(
-        cfg_data["lilypond_templates_dir"], "all-schemata-template.ly"
-    ),
-    "all_schemata_random": os.path.join(
-        cfg_data["lilypond_templates_dir"], "all-schemata-template.ly"
-    ),
-    "random_schemata": os.path.join(
-        cfg_data["lilypond_templates_dir"], "all-schemata-template.ly"
-    ),
     "random_schemata": os.path.join(cfg_data["lilypond_templates_dir"], "random-schemata.ly"),
     "random_schemata_vars": os.path.join(cfg_data["lilypond_templates_dir"], "random-schemata-vars.ly"),
     "random_forms": os.path.join(cfg_data["lilypond_templates_dir"], "random-forms.ly"),

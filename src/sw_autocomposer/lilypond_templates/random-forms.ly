@@ -8,7 +8,7 @@
 
 \markup { \fontsize #3 "FormTimeSignature" }
 
-\markup \vspace #1
+\markup \vspace #0.4
 
 \markup { \fontsize #4 \bold "Eight Measure Form" }
 
@@ -30,15 +30,21 @@
   Periods have two subphrases (antecedent + consequent), each consisting of a basic idea and contrasting idea. The antecedent ends in a weaker cadence, while the consequent ends in a stronger cadence. In other words, the antecedent asks, and the consequent answers.
 }
 
-\markup \vspace #1
+\markup \vspace #0.4
 
 \markup {
   \image #X #90 \withRelativeDir "FormImgPathEightBar"
 }
 
-\markup \vspace #1
+\markup \vspace #0.4
 
 \markup { \fontsize #4 \bold "Small Form" }
+
+\markup \vspace #0.4
+
+\markup \wordwrap {
+  For expanding eight-measure forms into larger compositions.
+}
 
 \markup \vspace #0.4
 

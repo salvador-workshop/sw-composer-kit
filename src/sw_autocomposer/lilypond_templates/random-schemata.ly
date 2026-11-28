@@ -1,13 +1,16 @@
 %------------------------------------------------------------
 
 \header {
-  subtitle = \markup { \fontsize #5 "Harmonic Schemata" }
+  subtitle = \markup \center-column {
+    \fontsize #5 "Harmonic Schemata"
+    \vspace #0.4
+  }
 }
 
 \markup { \fontsize #4 \bold "Opening Schema" }
 
 \score {
-  \header { piece = "SchemaLabelOpening" }
+  \header { piece = \markup { \fontsize #2 "SchemaLabelOpening" }}
   \new PianoStaff
   <<
     \new Staff = "upper" \transpose c c {
@@ -40,7 +43,7 @@
 \markup { \fontsize #4 \bold "Continuing Schema" }
 
 \score {
-  \header { piece = "SchemaLabelContinuing" }
+  \header { piece = \markup { \fontsize #2 "SchemaLabelContinuing" }}
   \new PianoStaff
   <<
     \new Staff = "upper" \transpose c c {
@@ -73,7 +76,7 @@
 \markup { \fontsize #4 \bold "Contrasting Schema" }
 
 \score {
-  \header { piece = "SchemaLabelContrast" }
+  \header { piece = \markup { \fontsize #2 "SchemaLabelContrast" }}
   \new PianoStaff
   <<
     \new Staff = "upper" \transpose c c {
